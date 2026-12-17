@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FORGE FITNESS | Train Beyond Limits</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#101010;color:white;font-family:'DM Sans',sans-serif}
+header{height:85px;padding:0 8%;display:flex;align-items:center;justify-content:space-between;background:#101010;border-bottom:1px solid #292929}
+.logo{font-family:Oswald,sans-serif;font-size:30px;font-weight:700;letter-spacing:3px}
+.logo span{color:#d2a65e}
+nav{display:flex;gap:32px}
+nav a{color:#ccc;text-decoration:none;font-size:12px;letter-spacing:1px}
+nav a:hover{color:#d2a65e}
+.hero{min-height:680px;background:linear-gradient(90deg,rgba(0,0,0,.92),rgba(0,0,0,.2)),url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2000&q=85') center/cover;display:flex;align-items:center;padding:80px 10%}
+.hero-content{max-width:650px}
+.tag{color:#d2a65e;font-size:12px;letter-spacing:4px;font-weight:700;margin-bottom:25px}
+h1{font-family:Oswald,sans-serif;font-size:clamp(65px,9vw,115px);line-height:.98;font-weight:700}
+h1 span{color:#d2a65e}
+.hero p{color:#bbb;line-height:1.8;margin:30px 0;max-width:480px}
+.btn{display:inline-block;background:#d2a65e;color:#111;padding:17px 30px;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:2px;transition:.3s}
+.btn:hover{background:#f0c77e;transform:translateY(-3px)}
+section{padding:100px 9%}
+.heading{text-align:center;margin-bottom:55px}
+.heading .tag{margin-bottom:15px}
+h2{font-family:Oswald,sans-serif;font-size:48px;text-transform:uppercase}
+.heading p{color:#999;margin-top:12px;font-size:14px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.service{background:#191919;border:1px solid #303030;overflow:hidden;transition:.3s}
+.service:hover{transform:translateY(-7px);border-color:#d2a65e}
+.service img{width:100%;height:230px;object-fit:cover}
+.service-info{padding:25px}
+.service h3{font-family:Oswald,sans-serif;font-size:25px;margin-bottom:12px}
+.service p{color:#999;font-size:13px;line-height:1.8}
+.memberships{background:#171717}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.price-card{padding:35px 27px;background:#101010;border:1px solid #333}
+.price-card.featured{border:1px solid #d2a65e;transform:scale(1.03)}
+.price-card h3{font-family:Oswald,sans-serif;font-size:27px}
+.price-card .amount{font-family:Oswald,sans-serif;font-size:43px;color:#d2a65e;margin:20px 0}
+.price-card .amount span{font-size:14px;color:#999}
+.price-card ul{list-style:none;color:#aaa;font-size:13px;line-height:3}
+.price-card li:before{content:'✓ ';color:#d2a65e}
+.price-card .btn{margin-top:25px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
+.about img{width:100%;height:430px;object-fit:cover}
+.about p{color:#aaa;line-height:1.9;margin:25px 0}
+.about h2{line-height:1.1}
+.stats{background:#d2a65e;color:#111;display:grid;grid-template-columns:repeat(3,1fr);text-align:center;padding:55px 8%;gap:20px}
+.stats strong{font-family:Oswald,sans-serif;font-size:45px}
+.stats p{font-size:12px;letter-spacing:2px;margin-top:8px}
+.contact{text-align:center;background:linear-gradient(rgba(0,0,0,.85),rgba(0,0,0,.9)),url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1800&q=85') center/cover}
+.contact p{color:#aaa;margin:20px auto 30px;max-width:450px;line-height:1.8}
+footer{padding:35px 9%;display:flex;justify-content:space-between;border-top:1px solid #333;color:#888;font-size:12px}
+@media(max-width:800px){
+.services,.prices{grid-template-columns:1fr}
+.about{grid-template-columns:1fr}
+.price-card.featured{transform:none}
+}
+@media(max-width:550px){
+header{padding:0 5%}
+nav{gap:12px}
+nav a{font-size:10px}
+.logo{font-size:23px}
+.hero{min-height:600px;padding:55px 7%}
+section{padding:75px 6%}
+h2{font-size:38px}
+.stats{padding:40px 5%}
+.stats strong{font-size:30px}
+.stats p{font-size:9px}
+footer{flex-direction:column;gap:15px;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">FORGE<span>.</span></div>
+<nav>
+<a href="#services">PALVELUT</a>
+<a href="#prices">HINNASTO</a>
+<a href="#about">MEISTÄ</a>
+</nav>
+</header>
+
+<div class="hero">
+<div class="hero-content">
+<div class="tag">FORGE FITNESS CLUB</div>
+<h1>BUILD YOUR<br><span>STRENGTH.</span></h1>
+<p>Enemmän kuin kuntosali. Paikka, jossa kehityt, haastat itsesi ja rakennat vahvemman version itsestäsi.</p>
+<a href="#prices" class="btn">TUTUSTU JÄSENYYKSIIN</a>
+</div>
+</div>
+
+<section id="services">
+<div class="heading">
+<div class="tag">TRAIN YOUR WAY</div>
+<h2>Kaikki mitä tarvitset.</h2>
+<p>Laadukkaat puitteet tavoitteidesi saavuttamiseen.</p>
+</div>
+<div class="services">
+<div class="service">
+<img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=85" alt="Voimaharjoittelu">
+<div class="service-info">
+<h3>VOIMAHARJOITTELU</h3>
+<p>Monipuoliset vapaat painot ja laadukkaat voimaharjoittelulaitteet.</p>
+</div>
+</div>
+<div class="service">
+<img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=85" alt="Kuntosali">
+<div class="service-info">
+<h3>MODERNI KUNTOSALI</h3>
+<p>Tilavat harjoittelualueet ja monipuolinen laitevalikoima.</p>
+</div>
+</div>
+<div class="service">
+<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85" alt="Personal training">
+<div class="service-info">
+<h3>PERSONAL TRAINING</h3>
+<p>Henkilökohtaista valmennusta ja tukea tavoitteisiisi.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="memberships" id="prices">
+<div class="heading">
+<div class="tag">MEMBERSHIPS</div>
+<h2>Valitse tavoitteesi.</h2>
+<p>Löydä itsellesi sopiva jäsenyys.</p>
+</div>
+<div class="prices">
+<div class="price-card">
+<h3>STARTER</h3>
+<div class="amount">29€ <span>/ kk</span></div>
+<ul>
+<li>Kuntosalin käyttö</li>
+<li>Peruslaitteet ja painot</li>
+<li>Ei sitoutumisaikaa*</li>
+</ul>
+<a href="#contact" class="btn">VALITSE</a>
+</div>
+<div class="price-card featured">
+<h3>PREMIUM</h3>
+<div class="amount">39€ <span>/ kk</span></div>
+<ul>
+<li>Kaikki kuntosalipalvelut</li>
+<li>Ryhmäliikuntatunnit</li>
+<li>Laajat harjoittelualueet</li>
+<li>Henkilökohtainen aloitusopastus</li>
+</ul>
+<a href="#contact" class="btn">VALITSE</a>
+</div>
+<div class="price-card">
+<h3>ELITE</h3>
+<div class="amount">59€ <span>/ kk</span></div>
+<ul>
+<li>Kaikki Premium-edut</li>
+<li>Personal training -aloitus</li>
+<li>Lisäpalvelut</li>
+</ul>
+<a href="#contact" class="btn">VALITSE</a>
+</div>
+</div>
+</section>
+
+<div class="stats">
+<div><strong>24/7</strong><p>HARJOITTELU</p></div>
+<div><strong>100%</strong><p>SITOUTUMINEN</p></div>
+<div><strong>1 GOAL</strong><p>KEHITYS</p></div>
+</div>
+
+<section class="about" id="about">
+<img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=1000&q=85" alt="Fitness harjoittelu">
+<div>
+<div class="tag">OUR PHILOSOPHY</div>
+<h2>NO EXCUSES.<br>JUST PROGRESS.</h2>
+<p>FORGE FITNESS on paikka ihmisille, jotka haluavat kehittyä. Uskomme kovaan työhön, johdonmukaisuuteen ja siihen, että jokainen harjoitus vie sinua eteenpäin.</p>
+<a href="#contact" class="btn">TULE MUKAAN</a>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="tag">START YOUR JOURNEY</div>
+<h2>ON YOUR TERMS.</h2>
+<p>Oletko valmis ottamaan seuraavan askeleen? Ota yhteyttä ja kysy lisää jäsenyyksistä.</p>
+<a href="mailto:info@forge-demo.fi" class="btn">OTA YHTEYTTÄ</a>
+</section>
+
+<footer>
+<div class="logo">FORGE<span>.</span></div>
+<p>© 2026 FORGE FITNESS – DEMOSIVUSTO</p>
+<p>TRAIN HARD. STAY STRONG.</p>
+</footer>
+
+</body>
+</html>
